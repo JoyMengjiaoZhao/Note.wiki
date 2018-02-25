@@ -35,5 +35,5 @@ for line in fo:
 Lets say that you have just two documents I like pizza and I like Pasta. Your whole vocabulary consists of these words (I, like, pizza, pasta) For every word in the vocabulary, there is an index associated like so (1, 2, 3, 4). Now given a document like I like pasta it can be converted into a vector [1, 2, 4]. This is what the learn.preprocessing.VocabularyProcessor does. The parameter max_document_length makes sure that all the documents are represented by a vector of length max_document_length either by padding numbers if their length is shorter than max_document_length and clipping them if their length is greater than max_document_length.
 
 # 5. Shuffle data (matrix x)
-`shuffle_indices = np.random.permutation(np.arange(len(x)))<br>
-x_shuffled = x[shuffle_indices]`
+`shuffle_indices = np.random.permutation(np.arange(len(x)))`
+<br>`x_shuffled = x[shuffle_indices]`
