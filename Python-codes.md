@@ -15,3 +15,13 @@ Runoob
 `fo = list(open("runoob.txt", "r").readlines()) #依次读取每行
 for line in fo:                            
     line = line.strip()                             #去掉每行头尾空白` 
+# 3. numpy.concatenate((),axis=0/1)
+`>>> a = np.array([[1, 2], [3, 4]])
+>>> b = np.array([[5, 6]])
+>>> np.concatenate((a, b), axis=0)
+array([[1, 2],
+       [3, 4],
+       [5, 6]])
+>>> np.concatenate((a, b.T), axis=1)
+array([[1, 2, 5],
+       [3, 4, 6]])`
