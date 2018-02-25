@@ -1,4 +1,4 @@
-# Cross validation
+# 1. Cross validation
 K-fold Cross Validation
 
 K折交叉验证，我们每次的测试集将不再只包含一个数据，而是多个，具体数目将根据K的选取决定。比如，如果K=5，那么我们利用五折交叉验证的步骤就是：
