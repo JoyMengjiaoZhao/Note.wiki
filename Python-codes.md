@@ -9,7 +9,7 @@ Output: <br>
 -----Runoob  
 Runoob
 
-#2. readlines()
+# 2. readlines()
 .readlines()自动将文件内容分析成一个行的列表，该列表可以由 Python 的 for... in ... 结构进行处理
 <br># 打开文件
 `fo = list(open("runoob.txt", "r").readlines()) #依次读取每行
