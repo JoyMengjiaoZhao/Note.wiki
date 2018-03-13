@@ -126,3 +126,7 @@ In main function: aaa
 如果a=b的话， a和b的地址是相同的；如果只是想拷贝，那么就得用 a=b[:]。
 
 ！！！注意这一点，这可是可以引起重大错误的。。。
+# Rank Array!
+`sorted(nums)`<br>
+`sum()`
+`sorted(nums)[::2]`全部奇数相加
