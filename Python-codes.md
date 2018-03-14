@@ -134,5 +134,8 @@ In main function: aaa
 ## You can't assign values to List items which don't exist. 
 You can use one of the two methods to solve this problem. One, you can use this command List.append(value). or Second, you can create a list apriori which contains as many zeros as your list will contain by using the command unsortedList= numpy.zeros(i), it will create a list with i number of zeros then you can replace those zeros using your code.
 ## get a r*c size matrix nums in list format
-`nums=range(r*c)
-numpy.reshape(nums, (r, c)).tolist()`
+`nums=range(r*c)<br>
+numpy.reshape(nums, (r, c)).tolist()`<br>
+`import numpy as np`<br>
+`np.array([[1,2,3],[4,5,6]]).tolist()`<br>
+`[[1, 2, 3], [4, 5, 6]]`<br>
