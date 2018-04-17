@@ -1,6 +1,7 @@
 # C++中"std::"是什么意思?
 std是一个类（输入输出标准），它包括了cin成员和cout成员，using name space std ，以后才能使用它的成员。
 # 如何在Mac下编写并运行C++程序？
+## 使用vim新建一个c++程序文件，例如test.cpp : vim test.cpp
 HelloWorld.cpp
 #include<iostream>
 using namespace std;
