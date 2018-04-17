@@ -26,7 +26,8 @@ Hello world!
 6
 g++编译
 ## 编译
-$ g++ -o HelloWorld HelloWorld.cpp 
+$ g++ -c HelloWorld.cpp. <br>
+$ g++ -o HelloWorld HelloWorld.o 
 
 ## 执行
 $ ./HelloWorld 
