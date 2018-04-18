@@ -32,3 +32,8 @@ $ g++ -o HelloWorld HelloWorld.o
 ## 执行
 $ ./HelloWorld 
 Hello world!
+# The main function
+has return type type of int <br>
+can be declared the following two formats: <br>
+`int main();`<br>
+`int main(int arg,char* arg[]);`
