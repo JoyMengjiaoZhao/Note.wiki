@@ -36,4 +36,4 @@ Hello world!
 has return type type of int <br>
 can be declared the following two formats: <br>
 `int main();`<br>
-`int main(int arg,char* arg[]);`
+`int main(int arg,char* arg[]);` // two-argument variant allows arbitrary number of C-style strings to be passed to program from environment in which program run. <br>
